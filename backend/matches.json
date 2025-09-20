@@ -1,0 +1,42 @@
+[
+  {
+    "utc": "2026-06-12T16:00:00Z",
+    "teams": [
+      "USA",
+      "MEX"
+    ],
+    "label": "Opening Day Showcase"
+  },
+  {
+    "utc": "2026-06-13T19:00:00Z",
+    "teams": [
+      "ARG",
+      "POR"
+    ],
+    "label": "Featured Group Match"
+  },
+  {
+    "utc": "2026-06-14T20:00:00Z",
+    "teams": [
+      "BRA",
+      "ENG"
+    ],
+    "label": "Featured Group Match"
+  },
+  {
+    "utc": "2026-06-15T17:00:00Z",
+    "teams": [
+      "FRA",
+      "GER"
+    ],
+    "label": "Featured Group Match"
+  },
+  {
+    "utc": "2026-06-16T18:00:00Z",
+    "teams": [
+      "ESP",
+      "NED"
+    ],
+    "label": "Featured Group Match"
+  }
+]
